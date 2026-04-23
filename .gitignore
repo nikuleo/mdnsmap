@@ -1,0 +1,12 @@
+# Build output
+/mdnsmap
+*.exe
+
+# Go test / tooling
+*.out
+*.test
+
+# Editors
+.idea/
+.vscode/
+.DS_Store
